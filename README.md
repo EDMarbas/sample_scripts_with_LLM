@@ -1,4 +1,4 @@
-# Python Automation Samples
+# Python Automation Samples with LLM Integration
 
 Two Python scripts demonstrating how I use the OpenAI API to automate e-commerce product content and data processing.
 
